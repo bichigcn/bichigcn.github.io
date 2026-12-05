@@ -1,1 +1,1 @@
-# bichigcn.github.io
+# ᠮᠣᠩᠭᠤᠯ ᠪᠢᠴᠢᠭ
